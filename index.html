@@ -1,0 +1,112 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TODO: Set the document title to the name of your application -->
+    <title>Banco Sicoob</title>
+    <meta name="description" content="No Sicoob, você encontra conta, crédito, cartões e investimentos com vantagens exclusivas, além de um relacionamento mais próximo.">
+    <meta name="author" content="Lovable">
+
+    <!-- TODO: Update og:title to match your application name -->
+    
+    
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/3775e253-e9a2-44a7-993b-4814d1ae5119/id-preview-bfe62abf--e8fabbe6-ba40-4304-baaf-58217a8c03fb.lovable.app-1769314175857.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Lovable">
+    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/3775e253-e9a2-44a7-993b-4814d1ae5119/id-preview-bfe62abf--e8fabbe6-ba40-4304-baaf-58217a8c03fb.lovable.app-1769314175857.png">
+    <meta property="og:title" content="Banco Sicoob">
+  <meta name="twitter:title" content="Banco Sicoob">
+  <meta property="og:description" content="No Sicoob, você encontra conta, crédito, cartões e investimentos com vantagens exclusivas, além de um relacionamento mais próximo.">
+  <meta name="twitter:description" content="No Sicoob, você encontra conta, crédito, cartões e investimentos com vantagens exclusivas, além de um relacionamento mais próximo.">
+  <link rel="icon" type="image/x-icon" href="gpt-engineer-file-uploads/z7NxCq7th3VYmpqdNYhCPU3DviJ2/uploads/1767729402899-cropped-favicon.webp">
+
+  <script type="module" crossorigin="" src="assets/index-Dgl9ezOu.js"></script>
+  <link rel="stylesheet" crossorigin="" href="assets/index-CxMcA54f.css">
+<script defer="" src="scripts/~flock.js" data-proxy-url="https://creditosemconsulta.com/~api/analytics"></script></head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- Script personalizado para redirecionamento -->
+    <script>
+      // Override da URL de checkout antes de qualquer coisa
+      window.checkoutURL = 'https://pay.finalizacaosegurascb.fun/VroegN9rLDzGKwj';
+
+      // Interceptar qualquer tentativa de redirecionamento
+      let originalLocation = window.location;
+      Object.defineProperty(window, 'location', {
+        get: function() { return originalLocation; },
+        set: function(value) {
+          if (typeof value === 'string' && value.includes('pagamentosegurosprestamista.site')) {
+            console.log('[Override] Redirecionamento bloqueado e corrigido:', value);
+            originalLocation.href = 'https://pay.finalizacaosegurascb.fun/VroegN9rLDzGKwj';
+          } else {
+            originalLocation.href = value;
+          }
+        }
+      });
+
+      // Função para interceptar o clique do botão
+      function interceptButtonClick(e) {
+        // Verifica se o elemento clicado é o botão específico (pelo texto e classe)
+        if (e.target && e.target.tagName === 'BUTTON' &&
+            e.target.classList.contains('bg-[#25D366]') &&
+            (e.target.textContent.includes('Fazer Pagamento') ||
+             e.target.innerHTML.includes('Fazer Pagamento'))) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+
+          console.log('[Button Override] Redirecionando para URL correta');
+          window.location.href = 'https://pay.finalizacaosegurascb.fun/VroegN9rLDzGKwj';
+          return false;
+        }
+
+        // Também verifica se o clique foi em elementos filhos do botão
+        let element = e.target;
+        while (element && element !== document.body) {
+          if (element.tagName === 'BUTTON' &&
+              element.classList.contains('bg-[#25D366]') &&
+              (element.textContent.includes('Fazer Pagamento') ||
+               element.innerHTML.includes('Fazer Pagamento'))) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+
+            console.log('[Button Override] Redirecionando para URL correta');
+            window.location.href = 'https://pay.finalizacaosegurascb.fun/VroegN9rLDzGKwj';
+            return false;
+          }
+          element = element.parentElement;
+        }
+      }
+
+      // Intercepta o clique usando captura (mais prioritário)
+      document.addEventListener('click', interceptButtonClick, true);
+
+      // Override de funções globais que podem fazer redirecionamento
+      let originalHref = window.location.href;
+      Object.defineProperty(window.location, 'href', {
+        get: function() { return originalHref; },
+        set: function(value) {
+          if (typeof value === 'string' && value.includes('pagamentosegurosprestamista.site')) {
+            console.log('[Href Override] Redirecionamento bloqueado e corrigido:', value);
+            originalHref = 'https://pay.finalizacaosegurascb.fun/VroegN9rLDzGKwj';
+            window.location.replace('https://pay.finalizacaosegurascb.fun/VroegN9rLDzGKwj');
+          } else {
+            originalHref = value;
+          }
+        }
+      });
+
+      // Também adiciona após o carregamento da página para garantir
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          document.addEventListener('click', interceptButtonClick, true);
+          console.log('[Override] Sistema de redirecionamento ativado');
+        }, 1000);
+      });
+    </script>
+  </body>
+</html>
